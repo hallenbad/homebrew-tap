@@ -1,8 +1,8 @@
 class Staan < Formula
   desc "Search the web and fetch page content with Staan from the CLI or MCP"
   homepage "https://github.com/hallenbad/staan-cli"
-  url "https://github.com/hallenbad/staan-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "c76685e2eeb31382e3017dc8ba912eb14733428a004b1d32ada3a2328408d757"
+  url "https://github.com/hallenbad/staan-cli/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "97973d8ae0487759d994f4627190125620ec083e26ab05a12ed594a29970624d"
   head "https://github.com/hallenbad/staan-cli.git", branch: "main"
 
   livecheck do
